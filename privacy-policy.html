@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for AI Ads & Content Studio App">
+    <title>Privacy Policy - AI Ads & Content Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0284c7;
+            --bg-deep: #0f172a;
+            --bg-card: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: rgba(255, 255, 255, 0.1);
+            --gradient: linear-gradient(135deg, #0ea5e9, #6366f1);
+            --glass: rgba(30, 41, 59, 0.7);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hero {
+            position: relative;
+            padding: 100px 20px 140px;
+            text-align: center;
+            background: radial-gradient(circle at top right, rgba(14, 165, 233, 0.15), transparent),
+                radial-gradient(circle at bottom left, rgba(99, 102, 241, 0.1), transparent);
+            overflow: hidden;
+        }
+
+        .studio-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 16px;
+            background: rgba(14, 165, 233, 0.1);
+            border: 1px solid rgba(14, 165, 233, 0.2);
+            border-radius: 100px;
+            color: var(--primary);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .app-icon {
+            width: 96px;
+            height: 96px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .app-icon svg {
+            width: 54px;
+            height: 54px;
+            fill: var(--primary);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -60px auto 100px;
+            padding: 0 24px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .content-card {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 60px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .last-updated {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 50px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section {
+            margin-bottom: 48px;
+        }
+
+        .section h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .section h2::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 2px;
+            transform: rotate(45deg);
+        }
+
+        .section p {
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        .section ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .section li {
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 12px;
+            color: var(--text-muted);
+        }
+
+        .section li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .highlight {
+            background: rgba(14, 165, 233, 0.05);
+            border-radius: 16px;
+            padding: 24px;
+            margin: 24px 0;
+            border: 1px solid rgba(14, 165, 233, 0.1);
+        }
+
+        .contact-box {
+            background: var(--bg-deep);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+            margin-top: 40px;
+        }
+
+        .contact-box h3 {
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 60px 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+        }
+
+        .footer a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Cookie Banner */
+        .cookie-banner {
+            position: fixed;
+            bottom: 32px;
+            left: 32px;
+            right: 32px;
+            max-width: 500px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 24px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            transform: translateY(150%);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .cookie-banner.show {
+            transform: translateY(0);
+        }
+
+        .accept-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .accept-btn:hover {
+            background: var(--primary-dark);
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 768px) {
+            .content-card {
+                padding: 32px;
+            }
+
+            .hero {
+                padding: 60px 20px 100px;
+            }
+
+            .cookie-banner {
+                left: 16px;
+                right: 16px;
+                bottom: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <div class="studio-badge">Digital Content Studio</div>
+        <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+        </div>
+        <h1>Privacy Policy</h1>
+        <p>AI Ads & Content Studio</p>
+    </div>
+
+    <main class="container">
+        <article class="content-card">
+            <div class="last-updated">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                Last updated: March 6, 2026
+            </div>
+
+            <section class="section">
+                <h2>Giới thiệu</h2>
+                <p>Chào mừng bạn đến với <strong>AI Ads & Content Studio</strong> ("chúng tôi" hoặc "Studio"). Chính
+                    sách Bảo mật này giải thích cách chúng tôi thu thập, sử dụng và bảo vệ thông tin của bạn khi bạn sử
+                    dụng ứng dụng của chúng tôi.</p>
+                <p>Bằng cách sử dụng Studio, bạn đồng ý với các điều khoản trong chính sách này. Nếu bạn không đồng ý,
+                    vui lòng ngừng sử dụng ứng dụng.</p>
+            </section>
+
+            <section class="section">
+                <h2>Dữ liệu chúng tôi thu thập</h2>
+                <p>Chúng tôi cam kết minh bạch về dữ liệu được xử lý trong Studio:</p>
+                <ul>
+                    <li><strong>Thông tin cá nhân:</strong> Tên, email và chi tiết liên hệ khi bạn đăng ký hoặc gửi yêu
+                        cầu hỗ trợ.</li>
+                    <li><strong>Dữ liệu AI:</strong> Các prompt và nội dung bạn nhập để tạo quảng cáo hoặc nội dung sáng
+                        tạo.</li>
+                    <li><strong>Thông tin thiết bị:</strong> Loại thiết bị, hệ điều hành và ID quảng cáo ẩn danh (IDFA).
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Cách sử dụng thông tin</h2>
+                <p>Thông tin của bạn được sử dụng để:</p>
+                <ul>
+                    <li>Vận hành và tối ưu hóa các tính năng thiết kế sáng tạo.</li>
+                    <li>Cải thiện độ chính xác của các mô hình AI Ads.</li>
+                    <li>Giao tiếp về các cập nhật tính năng mới trong Studio.</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Bảo mật dữ liệu</h2>
+                <div class="highlight">
+                    <p>Dữ liệu của bạn được mã hóa và lưu trữ trên hệ thống máy chủ bảo mật. Chúng tôi không bao giờ bán
+                        dữ liệu cá nhân của bạn cho bên thứ ba.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Quyền riêng tư trẻ em</h2>
+                <p>Studio không dành cho trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập dữ liệu từ trẻ vị thành
+                    niên.</p>
+            </section>
+
+            <section class="section">
+                <h2>Liên hệ chúng tôi</h2>
+                <div class="contact-box">
+                    <h3>Thông tin phản hồi</h3>
+                    <p><strong>Account Holder:</strong> Duy Tra</p>
+                    <p><strong>App:</strong> AI Ads & Content Studio</p>
+                    <p><strong>Platform:</strong> Apple App Store</p>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 AI Ads & Content Studio. All rights reserved.</p>
+        <p style="margin-top: 16px;">
+            <a href="terms-of-use.html">Terms of Use</a> |
+            <a href="#">Support</a>
+        </p>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner">
+        <p style="margin:0; font-size: 0.9rem; color: var(--text-muted)">Chúng tôi sử dụng cookies để cải thiện trải
+            nghiệm sáng tạo nội dung của bạn trong Studio. Bằng cách nhấn "Chấp nhận", bạn đồng ý với chính sách của
+            chúng tôi.</p>
+        <button id="accept-cookies" class="accept-btn">Chấp nhận</button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const banner = document.getElementById('cookie-banner');
+            const acceptBtn = document.getElementById('accept-cookies');
+            if (!localStorage.getItem('studioConsent')) {
+                setTimeout(() => banner.classList.add('show'), 1500);
+            }
+            acceptBtn.addEventListener('click', () => {
+                localStorage.setItem('studioConsent', 'true');
+                banner.classList.remove('show');
+            });
+        });
+    </script>
+</body>
+
+</html>
